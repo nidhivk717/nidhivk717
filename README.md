@@ -1,42 +1,61 @@
-Hi, I'm Nidhi!
+# Hi, I'm Nidhi V K!
 
-Electronics & Communication Engineering Student | VLSI | Physical design
+### Electronics & Communication Engineering Student | VLSI Design
 
-I'm interested in VLSI Design, RTL Design, Digital Electronics and Semiconductor Technology.
+I'm interested in understanding how digital logic transforms into real hardware. My current focus is VLSI Design, RTL Design and Semiconductor Technology.
 
-I enjoy working with digital circuits and exploring hardware design through Verilog and SystemVerilog.
+I enjoy exploring digital circuits, designing hardware using Verilog and learning through practical projects.
 
-Technical Interests
+---
 
-- VLSI Design
-- RTL Design
-- Digital Logic Design
-- Semiconductor Technology
-- Timing Analysis
+## About Me
 
-Tools & Languages
+- Electronics & Communication Engineering student
+- Interested in VLSI and digital hardware design
+- Exploring RTL Design and Functional Verification
+- Currently building my technical portfolio through projects
 
-- Verilog
-- SystemVerilog
-- ModelSim
-- Xilinx Vivado
-- Cadence
+## Technical Skills
 
-Projects
+**Languages:** Verilog, SystemVerilog
 
-- AES Encryption – Hardware design and simulation
-- 4-Bit ALU – Arithmetic and logic unit design
-- ATM Controller – Digital controller design
-- Traffic Light Controller – Digital control system
-- Washing Machine Controller – FSM-based design
-- Full Adder – Combinational logic circuit
-- D Flip-Flop – Sequential logic circuit
+**Tools:** ModelSim, Xilinx Vivado
 
-Certifications
+**Areas:** Digital Logic Design, RTL Design, FPGA Design
 
-- NPTEL – VLSI Design and Timing Analysis
-- PCB Design and Fabrication Workshop
+## My Projects
 
-Connect with Me
+### VLSI Design Projects
+A collection of digital design projects using Verilog and SystemVerilog.
 
-- LinkedIn: https://www.linkedin.com/in/nidhi-v-k-44669b334
+Includes:
+- AES Encryption
+- 4-Bit ALU
+- ATM Controller
+- Traffic Light Controller
+- Washing Machine Controller
+- Full Adder
+- D Flip-Flop
+
+[View My VLSI Projects](https://github.com/nidhivk717/VLSI)
+
+### Other Projects
+- Private AI Assistant using Raspberry Pi
+
+[View My Projects](https://github.com/nidhivk717)
+
+## Education
+
+Bachelor of Engineering  
+Electronics & Communication Engineering  
+Visvesvaraya Technological University (VTU)
+
+## Career Interests
+
+VLSI Design | RTL Design | Digital Design | Semiconductor Technology
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/nidhi-v-k-44669b334)
+
+[GitHub](https://github.com/nidhivk717)
