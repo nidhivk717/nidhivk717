@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Nidhi!
 
-<!--
-**nidhivk717/nidhivk717** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Communication Engineering Student | VLSI
 
-Here are some ideas to get you started:
+I'm interested in VLSI Design, RTL Design, Digital Electronics and Semiconductor Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with digital circuits and exploring hardware design through Verilog and SystemVerilog.
+
+Technical Interests
+
+ VLSI Design
+ RTL Design
+ Digital Logic Design
+ Semiconductor Technology
+ Timing Analysis
+
+Tools & Languages
+
+ Verilog
+ SystemVerilog
+ ModelSim
+ Xilinx Vivado
+ Cadence
+
+Projects
+
+ AES Encryption – Hardware design and simulation
+ 4-Bit ALU – Arithmetic and logic unit design
+ ATM Controller – Digital controller design
+ Traffic Light Controller – Digital control system
+ Washing Machine Controller – FSM-based design
+ Full Adder – Combinational logic circuit
+ D Flip-Flop – Sequential logic circuit
+
+Certifications
+
+ NPTEL – VLSI Design and Timing Analysis
+ PCB Design and Fabrication Workshop
+
+Connect
+
+LinkedIn: https://www.linkedin.com/in/nidhi-v-k-44669b334
+
